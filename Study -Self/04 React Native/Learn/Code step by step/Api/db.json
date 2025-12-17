@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "age": 30,
+      "email": "alice@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "age": 25,
+      "email": "bob@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Charlie",
+      "age": 28,
+      "email": "charlie@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Diana",
+      "age": 32,
+      "email": "diana@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Ethan",
+      "age": 27,
+      "email": "ethan@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Fiona",
+      "age": 24,
+      "email": "fiona@gmail.com"
+    },
+    {
+      "id": "7",
+      "name": "George",
+      "age": 35,
+      "email": "george@gmail.com"
+    },
+    {
+      "id": "8",
+      "name": "Hannah",
+      "age": 29,
+      "email": "hannah@gmail.com"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "title": "Hello World",
+      "body": "This is my first post!"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "title": "React Native Tips",
+      "body": "Here are some tips for React Native."
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "title": "API Testing",
+      "body": "Testing APIs is important for development."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.lap {
+  background-color: blueviolet;
+  color: white;
+  margin: 20px;
+  padding: 40px;
+  border: 2px solid yellow;
+  border-radius: 20px;
+}

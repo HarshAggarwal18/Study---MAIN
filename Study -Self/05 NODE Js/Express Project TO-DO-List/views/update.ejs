@@ -1,0 +1,26 @@
+<html>
+  <head>
+    <title>Update Task</title>
+  </head>
+  <body>
+    <%- include('nav') %>
+    <div class="container">
+      <h1 style="padding-left: 35%">Update Task</h1>
+      <form action="" method="post" class="todo-form">
+        <input
+          type="text"
+          name="task"
+          placeholder="Enter your task"
+          required
+          value="<%=task.task%>"
+        />
+
+        <br />
+        <textarea name="desc" id=""><%=task.desc%></textarea>
+        <br />
+        <button type="submit">Update Task</button>
+        <br />
+      </form>
+    </div>
+  </body>
+</html>

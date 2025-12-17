@@ -1,0 +1,49 @@
+
+# ===== Common =====
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# ===== Node / React =====
+build/
+dist/
+.cache/
+.next/
+out/
+coverage/
+
+# ===== Spring Boot / Java =====
+target/
+*.class
+*.jar
+*.war
+*.ear
+.settings/
+.project
+.classpath
+
+# ===== Maven =====
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== Gradle =====
+.gradle/
+build/
+
+# ===== React Native =====
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+ios/Pods/
+ios/build/
+
+# ===== IDEs =====
+.vscode/
+.idea/
+*.iml
+
+# ===== OS =====
+*.swp

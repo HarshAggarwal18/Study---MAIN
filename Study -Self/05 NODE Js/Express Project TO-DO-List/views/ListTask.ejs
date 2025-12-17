@@ -1,0 +1,30 @@
+<html>
+  <head>
+    <title>List Task</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <%- include('nav') %>
+    <div class="container">
+      <h1 style="padding-left: 35%">List of Tasks</h1>
+
+      <form action="/delSelected" method="post" class="todo-form">
+        <button class="del">del Selected</button>
+        <% tasks.forEach(function(task) { %>
+        <li class="task-items">
+          <input
+            type="checkbox"
+            name="selectedTask"
+            value="<%=task._id %>"
+            class="del-selected"
+          />
+          <div class="task-title"><%= task.task %></div>
+          <div class="task-desc"><%= task.desc %></div>
+          <a class="del" href="/del/<%=task._id %>"> Del </a>
+          <a class="update-class" href="/update/<%= task._id %>"> update </a>
+        </li>
+        <% }); %>
+      </form>
+    </div>
+  </body>
+</html>

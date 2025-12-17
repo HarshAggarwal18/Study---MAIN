@@ -1,0 +1,58 @@
+{
+  "analysisSummary": {
+    "totalJobsChecked": 120,
+    "topMatchesCount": 5,
+    "bestMatch": "Frontend Developer at TechCorp",
+    "averageMatchPercent": 62.4,
+    "analyzedOn": "2025-11-01T09:45:00Z"
+  },
+  "matches": [
+    {
+      "jobId": "64af93b5e9f3b1e89c42d9f7",
+      "title": "Frontend Developer",
+      "company": "TechCorp",
+      "location": "San Francisco, CA",
+      "employmentType": "Full-Time",
+      "postedDate": "2025-10-28",
+      "matchScore": {
+        "overall": 78,
+        "skillsMatch": 85,
+        "experienceMatch": 70,
+        "educationMatch": 60
+      },
+      "matchingSkills": ["React", "TypeScript", "JavaScript", "CSS"],
+      "missingSkills": ["Jest", "Redux Toolkit"],
+      "whyFit": [
+        "Strong hands-on experience with React and TypeScript demonstrated across multiple projects.",
+        "Practical exposure to frontend frameworks aligns closely with TechCorp’s stack.",
+        "Solid understanding of UI design and CSS indicates good fit for the visual aspects of the role."
+      ],
+      "growthAreas": [
+        "Gain experience with frontend testing frameworks such as Jest or Cypress.",
+        "Deepen state management expertise with Redux Toolkit or Zustand.",
+        "Add exposure to CI/CD tools for production-grade deployments."
+      ],
+      "skillBreakdown": {
+        "frontend": ["React", "TypeScript", "CSS"],
+        "testing": ["Jest"],
+        "stateManagement": ["Redux Toolkit"]
+      },
+      "summary": "You are a good fit for this role, demonstrating a strong command of React and TypeScript. Improving test automation and Redux skills could elevate your readiness for senior-level positions."
+    }
+  ],
+  "recommendations": {
+    "topMissingSkills": ["Jest", "Redux Toolkit", "GraphQL"],
+    "coursesOrCertifications": [
+      {
+        "title": "Mastering React Testing with Jest",
+        "provider": "Udemy",
+        "url": "https://www.udemy.com/course/react-testing-with-jest/"
+      },
+      {
+        "title": "Advanced State Management in React",
+        "provider": "Coursera",
+        "url": "https://www.coursera.org/learn/react-redux"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title>form</title>
+  </head>
+  <body>
+    <h1>Update Form page</h1>
+    <form action="/updStd/<%= res._id %>" method="post">
+      id: <input type="text" name="id" value="<%= res.id %>" /><br />
+      Name: <input type="text" name="name" value="<%= res.name %>" /><br />
+      Email: <input type="email" name="email" value="<%= res.email %>" /><br />
+      Address:
+      <input type="text" name="address" value="<%= res.adress %>" /><br />
+      <input type="submit" value="Update Data" />
+      <a href="/view"> view Updated all Data </a>
+    </form>
+  </body>
+</html>

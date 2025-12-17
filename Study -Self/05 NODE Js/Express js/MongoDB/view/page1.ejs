@@ -1,0 +1,30 @@
+<html>
+  <head>
+    <title>Page 1</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <h1>Welcome to Page 1</h1>
+    <p>This is a sample page using EJS templating.</p>
+    <table border="1">
+      <tr>
+        <th>id</th>
+        <th>name</th>
+        <th>email</th>
+        <th>adress</th>
+        <th>Operation</th>
+      </tr>
+      <% res.forEach(std=> { %>
+      <tr>
+        <td><%= std.id%></td>
+        <td><%= std.name%></td>
+        <td><%= std.email%></td>
+        <td><%= std.adress%></td>
+        <td><a href="/get/delStd/<%= std._id%>">del</a></td>
+        <td><a href="/findStd/<%= std._id%>">Find and Update</a></td>
+        <!-- <td><a href="/updStd/<%= std._id%>">update</a></td> -->
+      </tr>
+      <% }) %>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+body {
+  background-color: black;
+  color: azure;
+}
+button {
+  font-weight: bold !important;
+}
+
+.img_effect :hover {
+  transform: scale(1.07);
+  transition: 0.3s ease;
+  /* display: none; */
+}
